@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: prettyfmt
-  version: "0.4.1"
+  version: "0.5.0"
   python_min: '3.10'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/prettyfmt-${{ version }}.tar.gz
-  sha256: e8f2f24826a109f410514a7d2a92ef25986942c75c4a5f2ba2d1ace216e2a39e
+  sha256: b642b92246ddf503bc0ba6fad6c0d0d366400afccabf42d283d761bf47b9291c
 
 build:
   number: 0
